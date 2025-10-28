@@ -17,6 +17,15 @@ func TestSearchWithRecursion(t *testing.T) {
 	}
 }
 
+func TestSearchWithSubSlices(t *testing.T) {
+	for _, tc := range testCases() {
+		t.Run(tc.name, func(t *testing.T) {
+			g := NewWithT(t)
+			g.Expect(binary.SearchWithSubSlices(tc.values, tc.target)).To(Equal(tc.expect))
+		})
+	}
+}
+
 func TestSearch(t *testing.T) {
 	for _, tc := range testCases() {
 		t.Run(tc.name, func(t *testing.T) {
@@ -24,6 +33,13 @@ func TestSearch(t *testing.T) {
 			g.Expect(binary.Search(tc.values, tc.target)).To(Equal(tc.expect))
 		})
 	}
+}
+
+func TestSearchExtra(t *testing.T) {
+	g := NewWithT(t)
+	values := []int{1, 2, 3, 4, 5, 7, 9, 10}
+	target := 9
+	g.Expect(binary.Search(values, target)).To(Equal(-1))
 }
 
 func testCases() []struct {

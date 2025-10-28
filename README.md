@@ -12,7 +12,9 @@ This doc is written in a curriculum style, only because I find that funny. This 
 You can do this at any point, but it's better if you first read the corresponding chapters of the book. I recommend you don't go too far into the book before starting to write some code. You probably won't really assimilate the concepts until you try to implement them.
 1. Implement [binary search](https://en.wikipedia.org/wiki/Binary_search).
 1. Implement a BST.
-2. Implement an in memory B-Tree. Fixed page size, no slotted pages.
+1. Implement an in memory B-Tree.
+   1. TODO: add info about preemtive vs delayed splitting. Link one ore more decent resources about btrees since most of existing links are for B+Trees.
+2. Implement an in memory BTree. Fixed page size, no slotted pages.
    1. https://web.stanford.edu/class/cs346/2015/notes/Blink.pdf
    2. https://pkg.go.dev/github.com/petar/GoLLRB/llrb
    3. https://github.com/google/btree
@@ -26,3 +28,24 @@ You can do this at any point, but it's better if you first read the correspondin
 7. Add compression to the B+Tree.
 8. Add background defragmentation to the B+Tree.
 9.  Implement overflowing making the B+Tree a B*Tree??
+
+
+---
+
+## Resources
+* https://betterprogramming.pub/build-a-nosql-database-from-the-scratch-in-1000-lines-of-code-8ed1c15ed924
+* https://github.com/boltdb/bolt
+  * https://github.com/timshannon/bolthold
+  * https://github.com/asdine/storm
+* https://www.sqlite.org/arch.html
+* https://riak.com/assets/bitcask-intro.pdf
+* https://www.youtube.com/c/CMUDatabaseGroup
+* https://www.reddit.com/r/databasedevelopment/comments/unj8d1/getting_started_with_database_development/
+* http://chi.cs.uchicago.edu/chidb/index.html
+* https://github.com/krasun/fbptree
+* https://github.com/chaisql/chai
+* https://github.com/cockroachdb/pebble
+* https://build-your-own.org/database/#table-of-contents
+* https://nakabonne.dev/posts/write-tsdb-from-scratch/
+* https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/
+* https://15445.courses.cs.cmu.edu/fall2023/notes/
